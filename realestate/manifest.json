@@ -1,7 +1,7 @@
 {
   "name": "부산 부동산 시세",
   "short_name": "부산 시세",
-  "description": "부산 16개 구·군 2026 하반기 아파트 실거래가 대시보드",
+  "description": "부산 16개 구·군 아파트 최근 2주 실거래가 대시보드",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
