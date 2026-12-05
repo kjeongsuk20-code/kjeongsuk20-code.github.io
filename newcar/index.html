@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#002c5f">
+<meta name="description" content="현대차·제네시스 신차, 페이스리프트, 연식변경, 단산 소식을 영업 상담용으로 정리한 페이지">
+<title>현대차·제네시스 신차 소식</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%97%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f3f0,#121417);--card:light-dark(#fff,#1c1f24);--ink:light-dark(#1d1d1b,#ececea);--sub:light-dark(#6b6a66,#a3a6ab);--line:light-dark(#e3e1dc,#2c3036);--brand:#002c5f;
+--full-bg:light-dark(#fde8e6,#3a1d1b);--full:light-dark(#b3261e,#ff9c94);--fl-bg:light-dark(#e3edfb,#1b2a40);--fl:light-dark(#1d4f91,#9cc3ff);--pw-bg:light-dark(#e4f3e8,#17301f);--pw:light-dark(#1f6f3c,#8fd9a6);--nw-bg:light-dark(#f3ecdf,#33291a);--nw:light-dark(#7a5312,#e7c27a);--my-bg:light-dark(#efe6f7,#2a1f36);--my:light-dark(#6a3d91,#d1b3f0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;overflow-x:clip}
+button,input{font-family:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--fl);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--brand);position:sticky;top:0;z-index:5;padding:4px 10px 0}
+.tabs{display:flex;max-width:620px;margin:0 auto}
+.tab{flex:1;border:0;background:transparent;color:#fff;opacity:.6;font-size:16px;font-weight:600;padding:12px 0 13px;border-bottom:3px solid transparent;cursor:pointer;min-height:48px}
+.tab.on{opacity:1;border-bottom-color:#fff}
+main{max-width:620px;margin:0 auto;padding:12px 14px 40px}
+.meta{font-size:13px;color:var(--sub);margin:2px 2px 10px}
+.search{position:relative;margin:0 0 10px}
+.search input{width:100%;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:11px 40px 11px 13px;font-size:16px;min-height:46px}
+.search input::placeholder{color:var(--sub)}
+.search input::-webkit-search-cancel-button{display:none}
+.search button{display:none;position:absolute;right:5px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;background:transparent;color:var(--sub);font-size:16px;line-height:1;cursor:pointer;border-radius:50%}
+.search.has button{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:7px 14px;font-size:15px;cursor:pointer;min-height:38px}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--sub);margin:0 2px 12px}
+.bd{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.full{background:var(--full-bg);color:var(--full)}.facelift{background:var(--fl-bg);color:var(--fl)}.power{background:var(--pw-bg);color:var(--pw)}.new{background:var(--nw-bg);color:var(--nw)}.my{background:var(--my-bg);color:var(--my)}.unk{background:transparent;color:var(--sub);border:1px dashed var(--sub)}
+.off{background:var(--pw-bg);color:var(--pw)}.rep{background:var(--line);color:var(--sub)}
+.br{background:transparent;border:1px solid var(--line);color:var(--sub);font-weight:500}
+.cd{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:9px;cursor:pointer;width:100%;text-align:left;display:block}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.nm{font-weight:600;font-size:17px;line-height:1.35}
+.when{font-size:15px;font-weight:600;color:var(--fl);margin-top:4px}
+.sm{font-size:14px;color:var(--sub);margin-top:2px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.dt{margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+.dt ul{margin:2px 0 0;padding-left:18px;font-size:14px;line-height:1.7}
+.k{font-size:12px;color:var(--sub);font-weight:600;margin-top:6px}
+.dt a{font-size:13px;color:var(--fl)}
+.empty{font-size:14px;color:var(--sub);padding:16px 2px}
+.notice{background:var(--nw-bg);border:1px solid var(--nw);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.notice .nt{font-size:15px;font-weight:700;color:var(--nw);display:flex;gap:6px;align-items:flex-start;line-height:1.4}
+.notice p{margin:7px 0 0;font-size:14px;line-height:1.6}
+.notice ul{margin:7px 0 0;padding-left:18px;font-size:13.5px;line-height:1.65}
+.notice li{margin:2px 0}
+</style>
+</head>
+<body>
+<header><nav class="tabs" id="tabs" aria-label="브랜드 선택"></nav></header>
+<main>
+  <p class="meta" id="meta">불러오는 중…</p>
+  <div class="search" id="searchbar">
+    <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="차종·키워드 검색 (예: 싼타페, 하이브리드)" aria-label="차종·키워드 검색">
+    <button type="button" id="qclear" aria-label="검색어 지우기">✕</button>
+  </div>
+  <div id="filters"></div>
+  <div id="view"></div>
+  <p class="meta" style="margin-top:16px">현대차·제네시스 발표와 언론 보도를 바탕으로 정리했습니다. "보도"는 아직 회사가 확정하지 않은 내용이니 고객에게는 예상으로 안내하세요. 매주 화·금 오전 신차 점검에 맞춰 자동으로 업데이트됩니다.</p>
+</main>
+<script>
+const TYPE={full:"풀체인지",facelift:"페이스리프트",my:"연식변경",power:"새 파워트레인",new:"새 차종"};
+const CHIPS=[["all","전체"],["full","풀체인지"],["facelift","페이스리프트"],["my","연식변경"],["power","새 파워트레인"],["new","새 차종"]];
+const STAT={official:["off","공식 발표"],reported:["rep","보도"],unknown:["unk","잘 모름"]};
+let DB=null, st={brand:"전체",f:"all",q:"",open:null};
+try{const s=JSON.parse(localStorage.getItem("nc2_state")||"null");if(s)st=Object.assign(st,s,{q:"",open:null});}catch(e){}
+const $=id=>document.getElementById(id);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const save=()=>{try{localStorage.setItem("nc2_state",JSON.stringify({brand:st.brand,f:st.f}));}catch(e){}};
+
+function buildUI(){
+  const tabs=$("tabs");
+  ["전체","현대","제네시스"].forEach(b=>{const t=el("button","tab",b);t.type="button";t.dataset.brand=b;t.onclick=()=>{st.brand=b;st.open=null;sync();};tabs.append(t);});
+  const f=$("filters");
+  const ch=el("div","chips");ch.id="chips";
+  CHIPS.forEach(([k,l])=>{const b=el("button","chip",l);b.type="button";b.dataset.f=k;b.onclick=()=>{st.f=k;st.open=null;sync();};ch.append(b);});
+  f.append(ch);
+  const lg=el("div","legend");
+  const a=el("span");a.append(el("span","bd off","공식 발표"),document.createTextNode(" 회사가 직접 발표"));
+  const b=el("span");b.append(el("span","bd rep","보도"),document.createTextNode(" 언론 보도·업계 예상"));
+  const u=el("span");u.append(el("span","bd unk","잘 모름"),document.createTextNode(" 확실한 정보 없음"));
+  lg.append(a,b,u);f.append(lg);
+  const qi=$("q");
+  qi.addEventListener("input",()=>{st.q=qi.value;st.open=null;sync();$("searchbar").classList.toggle("has",!!qi.value);});
+  $("qclear").onclick=()=>{qi.value="";st.q="";st.open=null;$("searchbar").classList.remove("has");sync();qi.focus();};
+}
+
+function sync(){
+  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.dataset.brand===st.brand));
+  document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.dataset.f===st.f));
+  renderList();
+  save();
+}
+
+function renderList(){
+  const v=$("view");v.innerHTML="";
+  if(!DB)return;
+  const q=(st.q||"").trim().toLowerCase();
+  if(DB.notice){
+    const n=el("div","notice");
+    n.append(el("div","nt","⚠️ "+DB.notice.title));
+    if(DB.notice.summary)n.append(el("p",null,DB.notice.summary));
+    if(DB.notice.points&&DB.notice.points.length){const ul=el("ul");DB.notice.points.forEach(t=>ul.append(el("li",null,t)));n.append(ul);}
+    v.append(n);
+  }
+  const hay=x=>[x.model,x.title,x.expected,(x.changes||[]).join(" "),x.tip||""].join(" ").toLowerCase();
+  const list=DB.items.filter(x=>(st.brand==="전체"||x.brand===st.brand)&&(st.f==="all"||x.type===st.f)&&(!q||hay(x).includes(q)));
+  if(q)v.append(el("p","meta","‘"+st.q.trim()+"’ 검색 결과 "+list.length+"건"));
+  if(!list.length){v.append(el("div","empty",q?"검색 결과가 없습니다. 다른 차종·키워드로 찾아보세요.":"해당하는 출시 예정 소식이 없습니다"));return;}
+  list.forEach((x,i)=>{
+    const c=el("button","cd");c.type="button";
+    const top=el("div","top");top.append(el("span","nm",x.model));
+    const tg=el("span","tags");
+    tg.append(el("span","bd br",x.brand),el("span","bd "+x.type,TYPE[x.type]||x.type),el("span","bd "+(STAT[x.status]||STAT.reported)[0],(STAT[x.status]||STAT.reported)[1]));
+    top.append(tg);c.append(top,el("div","when",x.expected),el("div","sm",x.title));
+    if(st.open===i){
+      const d=el("div","dt");
+      if(x.changes&&x.changes.length){d.append(el("div","k","무엇이 바뀌나"));const ul=el("ul");x.changes.forEach(t=>ul.append(el("li",null,t)));d.append(ul);}
+      if(x.tip){d.append(el("div","k","상담 포인트"),el("div","sm",x.tip));}
+      if(x.source_url&&/^https?:\/\//.test(x.source_url)){const s=el("a",null,"출처 보기");s.href=x.source_url;s.target="_blank";s.rel="noopener";s.onclick=e=>e.stopPropagation();const p=el("div");p.style.marginTop="8px";p.append(s);d.append(p);}
+      c.append(d);
+    }
+    c.onclick=()=>{st.open=st.open===i?null:i;renderList();};
+    v.append(c);
+  });
+}
+
+buildUI();
+sync();
+fetch("news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(j=>{DB=j;$("meta").textContent="출시 예정 소식 · 업데이트 "+DB.updated;renderList();})
+  .catch(()=>{$("meta").textContent="정보를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.";});
+</script>
+</body>
+</html>
