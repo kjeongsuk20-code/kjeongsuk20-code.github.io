@@ -1,6 +1,6 @@
 {
   "name": "자동차 용어 찾기",
-  "short_name": "차용어",
+  "short_name": "차사",
   "start_url": "/terms/",
   "display": "standalone",
   "background_color": "#14213d",
