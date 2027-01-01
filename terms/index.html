@@ -131,4 +131,5 @@ if(hot&&hot.snapshot)hot.snapshot(()=>({c:car.value,t:term.value}));
 const start=d=>{if(d&&d.c&&G.some(g=>g[1].includes(d.c))){car.value=d.c;term.value=d.t||''}draw()};
 draw();if(hot&&hot.ready)hot.ready(start);
 }
-</script></body></html>
+</script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));</script></body></html>
